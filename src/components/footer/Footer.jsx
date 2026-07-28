@@ -37,7 +37,7 @@ const Footer = () => {
                         <i className="bx bxl-github"></i>
                     </a>
                     <a
-                        href="https://www.instagram.com/leonid.yezerskyi/"
+                        href="https://www.instagram.com/leo_07102016/"
                         className="footer__social-link"
                         target="_blank"
                         rel="noreferrer"

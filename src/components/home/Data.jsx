@@ -53,11 +53,13 @@ const Data = () => {
                     ></path>
                 </svg>
             </h1>
-            <h3 className="home__subtitle">Fullstack Developer</h3>
-            <p className="home__description">I am a results-driven Fullstack JavaScript Developer with 2 years of commercial experience, based in Kyiv, Ukraine.
-                My professional approach is built on dedication and ownership. I am energized by deep-focus work, prioritizing well-engineered, scalable solutions that not only elevate the user experience but also optimize core business logic.
-                I strongly believe that real growth means always challenging yourself and enjoying the ride, no matter how tough it gets. I'm ready for any big challenge.
-                Let’s partner to solve complex problems and build robust digital foundations for a better world.</p>
+            <h3 className="home__subtitle">Automation Engineer & Fullstack Developer</h3>
+            <p className="home__description">
+                I am a Fullstack Developer and Automation Engineer with 3 years of commercial experience building web applications, AI-powered workflows, and business process automations.
+                <br />My experience combines frontend and backend development with workflow automation, system integrations, CRM configuration, and AI tools.
+                <br />In my current role, I work directly with the company founder, helping improve the product, automate operations, and build solutions that save time, eliminate repetitive work, and support business growth.
+                <br />I strongly believe that real growth comes from constantly challenging yourself and enjoying the journey, no matter how difficult it gets. I'm always ready to learn, take ownership, and embrace new challenges.
+            </p>
             <a href="#contact" className="button button--flex">
                 Say Hello
                 <svg

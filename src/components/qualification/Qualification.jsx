@@ -89,7 +89,7 @@ const Qualification = () => {
 
                         <div className="qualification__data">
                             <div>
-                                <h3 className="qualification__title">Frontend Developer</h3>
+                                <h3 className="qualification__title">Frontend Developer / Automation Engineer / Product & Operations Support</h3>
                                 <span className="qualification__subtitle">Compeers AI Corporation (Delaware, United States)</span>
                                 <div className="qualification__calendar">
                                     <i className="uil uil-calendar-alt"></i> 11.2024 - Present (full-time)

@@ -6,22 +6,24 @@ import CV from "../../assets/CV_LeonidYezerskyi.pdf"
 const About = () => {
     return (
         <section className="about section" id="about">
-            <h2 className="section__title">From Newsroom to Fullstack</h2>
+            <h2 className="section__title">From Newsroom to Fullstack & Automation</h2>
             <span className="section__subtitle">My introduction</span>
             <div className="about__container container grid">
                 <img src={AboutImg} alt="" className="about__img" />
                 <div className="about__data">
                     {/* <Info /> */}
                     <p className="about__description">
-                        I am a passionate Fullstack JavaScript Developer with 2 years of commercial experience, based in Kyiv, Ukraine.<br />
-                        My professional journey is defined by one core principle: deep immersion and mastery. When I commit to a field, I am driven by an intense curiosity that demands a profound understanding and hands-on experience.<br />
-                        This philosophy shaped my previous career: I spent 10 years in journalism, culminating in six years as the Head of the National and Capital News Department for a major nationwide media group. This same drive fueled my desire for exploration, leading me to spend 3 continuous years traveling across 25 countries.<br />
-                        Today, that same intense focus is dedicated entirely to the IT landscape. I possess a robust 2-year commercial background following specialized training, and I am eager to progress further. I excel at delivering well-engineered, scalable solutions that transition seamlessly from idea to execution.<br />
+                        I am a passionate Fullstack Developer and Automation Engineer with 3 years of commercial experience, based in Kyiv, Ukraine.<br />
+                        My professional journey has always been defined by one core principle: deep immersion and mastery. Whenever something truly captures my interest, I strive to understand it thoroughly, gain hands-on experience, and continuously improve.<br />
+                        This mindset shaped my previous career. I spent 10 years in journalism, including 6 years as the Head of the National and Capital News Department for a major nationwide media group. It also inspired me to spend three continuous years traveling across 25 countries, starting with only $100 - an experience that strengthened my adaptability, independence, and problem-solving skills.<br />
+                        Today, that same mindset is focused entirely on technology. Over the past three years, I have worked as a Fullstack Developer, Automation Engineer, and Product & Operations Support, building web applications, automating business processes, integrating third-party systems, and developing AI-powered workflows. Working directly with company founders has given me the opportunity to combine technical implementation with business thinking and deliver solutions that create measurable impact.<br />
                         I have a solid understanding of a broad technology stack, including:<br />
-                        <span className="about__textsubtitle">Front-end:</span> HTML, CSS, JavaScript, React, Redux, Next.js, Tailwind, TypeScript, Tiptap.<br />
-                        <span className="about__textsubtitle">Back-end & Databases:</span> Node.js/Express, MongoDB, PostgreSQL, Neon DB, Supabase, Strapi, Payload CMS.<br />
-                        <span className="about__textsubtitle">Mobile & Integrations:</span> React Native, Clerk Auth, OpenAI, Paddle, LiqPay.<br />
-                        <span className="about__textsubtitle">My goal is simple:</span> to leverage my dedication and unique background to solve complex problems and contribute to high-impact projects.
+                        <span className="about__textsubtitle">Front-end:</span> HTML, CSS, JavaScript, TypeScript, React, Redux, Next.js, Tailwind CSS, Tiptap.<br />
+                        <span className="about__textsubtitle">Back-end & Databases:</span> Node.js, Express.js, MongoDB, PostgreSQL, Neon DB, Supabase, Strapi, Payload CMS.<br />
+                        <span className="about__textsubtitle">Automation & Integrations:</span> n8n, HubSpot, REST APIs, Webhooks, OpenAI, Forsta (Decipher), Qualtrics, Webflow, WeWeb, Xano.<br />
+                        <span className="about__textsubtitle">Mobile & Services:</span> React Native, Clerk Auth, Paddle, LiqPay.<br />
+
+                        <span className="about__textsubtitle">My goal is simple:</span> to solve real business problems through technology, continuously grow as an engineer, and contribute to products that make a meaningful impact.
                     </p>
                     <a download="" href={CV} className="button button--flex">Download CV
                         <svg

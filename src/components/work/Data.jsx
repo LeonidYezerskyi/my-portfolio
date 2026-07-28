@@ -13,145 +13,131 @@ import Work20 from "../../assets/work20.jpg";
 import Work21 from "../../assets/work21.png";
 import Work22 from "../../assets/work22.png";
 import Work23 from "../../assets/work23.png";
-// import Work4 from "../../assets/work4.jpg";
-// import Work6 from "../../assets/work6.jpg";
-// import Work8 from "../../assets/work8.jpg";
-// import Work16 from "../../assets/work16.jpg";
-// import Work15 from "../../assets/work15.jpg";
-// import Work14 from "../../assets/work14.jpg";
-// import Work13 from "../../assets/work13.jpg";
-// import Work1 from "../../assets/work1.jpg";
+import Compeers from "../../assets/compeers.png";
+import DubaiPremierHotel from "../../assets/dubai-premier-hotel.png";
 
 export const projectsData = [
+    // =========================
+    // COMMERCIAL
+    // =========================
     {
-        id: 19,
-        image: Work19,
-        title: "CafeTobi",
-        category: "single project",
-        url: "https://www.sushi-tobi.co.ua",
+        id: 103,
+        image: Compeers,
+        title: "Compeers AI",
+        description: "AI-powered market research platform combining qualitative and quantitative research, automation workflows, and AI-driven insights for businesses.",
+        category: "commercial",
+        url: "https://www.compeers.ai/",
         urlGit: "private",
     },
     {
-        id: 20,
+        id: 100,
+        image: Work19,
+        title: "CafeTobi",
+        description: "Restaurant website with online ordering, POS integration, and payments.",
+        category: "commercial",
+        url: "https://sushi-tobi-co.vercel.app/",
+        urlGit: "private",
+    },
+    {
+        id: 101,
         image: Work20,
         title: "Card Real Estate",
-        category: "team project",
+        description: "Real estate platform with CMS, authentication, and agent dashboard.",
+        category: "commercial",
         url: "https://card-real-estate-front.vercel.app/",
         urlGit: "private",
     },
     {
-        id: 21,
+        id: 102,
         image: Work21,
         title: "Letterpal",
-        category: "team project",
+        description: "AI-powered application for generating professional cover letters.",
+        category: "commercial",
         url: "",
         urlGit: "private",
     },
 
+    // =========================
+    // PERSONAL
+    // =========================
+    {
+        id: 103,
+        image: DubaiPremierHotel,
+        title: "Dubai Premier Hotel",
+        description: "Hotel management dashboard with bookings, cabins, users, and analytics.",
+        category: "personal",
+        url: "https://dubai-premier-hotel.vercel.app/",
+        urlGit: "https://github.com/LeonidYezerskyi/dubai-premier-hotel",
+    },
     {
         id: 3,
         image: Work3,
         title: "Cocktails",
-        category: "team project",
+        description: "Cocktail discovery application with search and filtering.",
+        category: "personal",
         url: "https://yulenyka.github.io/cocktails-project/",
         urlGit: "https://github.com/LeonidYezerskyi/cocktails-project",
     },
-    // {
-    //     id: 15,
-    //     image: Work15,
-    //     title: "Wallet (Finance App)",
-    //     category: "team project",
-    //     url: "https://andrii-petlovanyi.github.io/walletX/login",
-    //     urlGit: "https://github.com/LeonidYezerskyi/walletX"
-    // },
     {
         id: 18,
         image: Work18,
         title: "Pets Gallery",
-        category: "single project",
+        description: "Interactive gallery for exploring different cat breeds.",
+        category: "personal",
         url: "https://petpaws-app.netlify.app/",
-        urlGit: "https://github.com/LeonidYezerskyi/pets-paw"
+        urlGit: "https://github.com/LeonidYezerskyi/pets-paw",
     },
-    // {
-    //     id: 4,
-    //     image: Work4,
-    //     title: "Pets",
-    //     category: "team project",
-    //     url: "https://pets-project-client.vercel.app/",
-    //     urlGit: "https://github.com/LeonidYezerskyi/pets_project_client"
-    // },
     {
         id: 2,
         image: Work2,
         title: "FoodSta",
-        category: "team project",
+        description: "Responsive food delivery landing page built in a team.",
+        category: "personal",
         url: "https://anatoliifedorenko.github.io/BroGrammers_project/",
-        urlGit: "https://github.com/LeonidYezerskyi/BroGrammers_project"
+        urlGit: "https://github.com/LeonidYezerskyi/BroGrammers_project",
     },
-    // {
-    //     id: 16,
-    //     image: Work16,
-    //     title: "New Post",
-    //     category: "single project",
-    //     url: "https://new-post-app.netlify.app/",
-    //     urlGit: "https://github.com/LeonidYezerskyi/new-post-app",
-    // },
     {
         id: 5,
         image: Work5,
         title: "Web Studio",
-        category: "single project",
+        description: "Responsive multi-page website focused on clean UI implementation.",
+        category: "personal",
         url: "https://leonidyezerskyi.github.io/goit-markup-hw-08/",
-        urlGit: "https://github.com/LeonidYezerskyi/goit-markup-hw-08"
-
+        urlGit: "https://github.com/LeonidYezerskyi/goit-markup-hw-08",
     },
-    // {
-    //     id: 6,
-    //     image: Work6,
-    //     title: "Movie Search",
-    //     category: "single project",
-    //     url: "https://leonidyezerskyi.github.io/goit-react-hw-05-movies/",
-    //     urlGit: "https://github.com/LeonidYezerskyi/goit-react-hw-05-movies"
-
-    // },
     {
         id: 7,
         image: Work7,
         title: "Finance Ledger",
-        category: "single project",
+        description: "Financial dashboard with data visualization and reporting.",
+        category: "personal",
         url: "https://leonidyezerskyi.github.io/finance-ledger-test/",
-        urlGit: "https://github.com/LeonidYezerskyi/finance-ledger-test"
-
+        urlGit: "https://github.com/LeonidYezerskyi/finance-ledger-test",
     },
-    // {
-    //     id: 8,
-    //     image: Work8,
-    //     title: "Tweets",
-    //     category: "single project",
-    //     url: "https://tweets-project-test.netlify.app/",
-    //     urlGit: "https://github.com/LeonidYezerskyi/tweets-project"
-    // },
     {
         id: 9,
         image: Work9,
         title: "GPT-3",
-        category: "single project",
+        description: "Landing page for an AI product inspired by OpenAI GPT-3.",
+        category: "personal",
         url: "https://gpt3-project-client.netlify.app/",
-        urlGit: "https://github.com/LeonidYezerskyi/gpt3-project-client"
+        urlGit: "https://github.com/LeonidYezerskyi/gpt3-project-client",
     },
     {
         id: 17,
         image: Work17,
-        title: "Crypto wallet",
-        category: "single project",
+        title: "Crypto Wallet",
+        description: "Cryptocurrency wallet interface with modern responsive design.",
+        category: "personal",
         url: "https://my-crypto-wallet-app.netlify.app/",
-        urlGit: "https://github.com/LeonidYezerskyi/my-wallet-app"
+        urlGit: "https://github.com/LeonidYezerskyi/my-wallet-app",
     },
     {
         id: 22,
         image: Work22,
         title: "Realestate CMS",
-        category: "team project backend",
+        description: "Backend CMS for managing real estate platform content.",
+        category: "personal",
         url: "",
         urlGit: "private",
     },
@@ -159,64 +145,64 @@ export const projectsData = [
         id: 23,
         image: Work23,
         title: "Letterpal CMS",
-        category: "team project backend",
+        description: "Administrative CMS powering the Letterpal AI platform.",
+        category: "personal",
         url: "",
         urlGit: "private",
     },
     {
         id: 10,
         image: Work10,
-        title: "Pets-server",
-        category: "team project backend",
+        title: "Pets Server",
+        description: "REST API backend for the Pets application.",
+        category: "personal",
         url: "https://github.com/LeonidYezerskyi/pets_project_api",
-        urlGit: "https://github.com/LeonidYezerskyi/pets_project_api"
+        urlGit: "https://github.com/LeonidYezerskyi/pets_project_api",
     },
     {
         id: 11,
         image: Work11,
-        title: "User-structure-server",
-        category: "single project backend",
+        title: "User Structure API",
+        description: "Node.js REST API for user management.",
+        category: "personal",
         url: "https://github.com/LeonidYezerskyi/user-structure-app-server",
-        urlGit: "https://github.com/LeonidYezerskyi/user-structure-app-server"
+        urlGit: "https://github.com/LeonidYezerskyi/user-structure-app-server",
     },
     {
         id: 12,
         image: Work12,
-        title: "Homework-REST-API",
-        category: "single project backend",
+        title: "REST API",
+        description: "RESTful API built with Express.js and MongoDB.",
+        category: "personal",
         url: "https://github.com/LeonidYezerskyi/nodejs-homework-REST-API",
-        urlGit: "https://github.com/LeonidYezerskyi/nodejs-homework-REST-API"
+        urlGit: "https://github.com/LeonidYezerskyi/nodejs-homework-REST-API",
     },
+
+    // =========================
+    // AUTOMATION
+    // =========================
     // {
-    //     id: 13,
-    //     image: Work13,
-    //     title: "Photomap",
-    //     category: "single project",
-    //     url: "https://expo.dev/@leonidyezer/goit-react-native-homework",
-    //     urlGit: "https://github.com/LeonidYezerskyi/goit-react-native-homework"
-    // },
-    // {
-    //     id: 14,
-    //     image: Work14,
-    //     title: "Furr-app",
-    //     category: "single project",
-    //     url: "https://expo.dev/@leonidyezer/furr-app",
-    //     urlGit: "https://github.com/LeonidYezerskyi/furr-app"
+    //     id: 200,
+    //     image: Automation1,
+    //     title: "AI Lead Generation",
+    //     description: "n8n workflow for AI-powered lead generation.",
+    //     category: "automation",
+    //     url: "",
+    //     urlGit: "",
     // },
 ];
 
 export const projectsNav = [
     {
-        name: 'all',
+        name: "all",
     },
     {
-        name: 'single project',
+        name: "commercial",
     },
     {
-        name: 'team project',
+        name: "personal",
     },
     {
-        name: 'backend',
+        name: "automation",
     },
-
-]
+];

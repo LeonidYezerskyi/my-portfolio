@@ -1,8 +1,9 @@
 import { useState, useEffect } from "react";
-import { projectsData } from "./Data";
-import { projectsNav } from "./Data";
+import { projectsData, projectsNav } from "./Data";
 import WorkItems from "./WorkItems";
 import ButtonLoadMore from "../buttonLoadMore/ButtonLoadMore";
+
+const PROJECTS_PER_PAGE = 6;
 
 const Works = () => {
     const [item, setItem] = useState({ name: "all" });
@@ -11,24 +12,12 @@ const Works = () => {
     const [page, setPage] = useState(1);
 
     useEffect(() => {
-        if (item.name === "all") {
-            setProjects(projectsData.slice(0, page * 3 + 3));
-        } else {
-            const filteredProjects = projectsData.filter((project) => {
-                if (item.name === "single project") {
-                    return project.category.includes("single project");
-                } else if (item.name === "team project") {
-                    return project.category.includes("team project");
-                } else if (item.name === "backend") {
-                    return project.category.includes("backend");
-                }
-            });
+        const filteredProjects =
+            item.name === "all"
+                ? projectsData
+                : projectsData.filter((project) => project.category === item.name);
 
-            const startIndex = (page - 1) * 3;
-            const endIndex = startIndex + 3;
-
-            setProjects(filteredProjects.slice(0, endIndex));
-        }
+        setProjects(filteredProjects.slice(0, page * PROJECTS_PER_PAGE));
     }, [item, page]);
 
     const handleClick = (e, index) => {
@@ -38,42 +27,42 @@ const Works = () => {
     };
 
     const onClickBtn = () => {
-        setPage((page) => page + 1);
+        setPage((prev) => prev + 1);
     };
 
-    const showLoadMoreButton =
+    const totalProjects =
         item.name === "all"
-            ? projects.length < projectsData.length
-            : projects.length < projectsData.filter((project) => project.category.includes(item.name)).length;
+            ? projectsData.length
+            : projectsData.filter((project) => project.category === item.name).length;
+
+    const showLoadMoreButton = projects.length < totalProjects;
 
     return (
-        <div>
+        <>
             <div className="work__filters">
-                {projectsNav.map((item, index) => {
-                    return (
-                        <span
-                            onClick={(e) => {
-                                handleClick(e, index);
-                            }}
-                            className={`${active === index ? "active-work" : ""} work__item`}
-                            key={index}
-                        >
-                            {item.name}
-                        </span>
-                    );
-                })}
+                {projectsNav.map((item, index) => (
+                    <span
+                        key={index}
+                        onClick={(e) => handleClick(e, index)}
+                        className={`${active === index ? "active-work" : ""} work__item`}
+                    >
+                        {item.name}
+                    </span>
+                ))}
             </div>
 
             <div className="work__container container grid">
-                {projects.map((item) => {
-                    return <WorkItems item={item} key={item.id} />;
-                })}
+                {projects.map((project) => (
+                    <WorkItems key={project.id} item={project} />
+                ))}
             </div>
 
             <div className="work_btn-load container">
-                {showLoadMoreButton && <ButtonLoadMore onClick={onClickBtn} />}
+                {showLoadMoreButton && (
+                    <ButtonLoadMore onClick={onClickBtn} />
+                )}
             </div>
-        </div>
+        </>
     );
 };
 
